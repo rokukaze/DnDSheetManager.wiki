@@ -17,14 +17,14 @@ Inserts are done by uploading text files with contains a JSON dictionary. Upload
 ### Command: add-campaign
 To add a campaign, the **command** field must be set to **add-campaign**. The attributes of the campaign is specified by **campaignInfo** dictionary inside the **info** field. The dictionary of **campaignInfo** must include a unique combination of **campaign**(campaign name), and **dungeonMaster**(player name) fields. 
 
-{"command":"add-campaign","info":{"campaignInfo":{"campaign":<campaign name>, "dungeonMaster":<player name>}}}
+`{"command":"add-campaign","info":{"campaignInfo":{"campaign":<campaign name>, "dungeonMaster":<player name>}}}`
 
 ### Command: add-player
 To add a player, the **command** field must be set to **add-player**. The attributes of the player is specified by the **playerInfo** dictionary inside the **info** field. The dictionary of **playerInfo** must include a unique **player** (player name) value.
 
-{"command":"add-player","info":{"playerInfo":{"player":<player name>}}}
+`{"command":"add-player","info":{"playerInfo":{"player":<player name>}}}`
 
 ### Command: add-character
 To add a character, the **command** field must be set to **add-character**. The attributes of the player is specified by the **characterInfo** dictionary inside the **info** field. The **info** field must also contain **playerInfo**, and **campaignInfo** fields specifying the player and campaign the character belongs to. The new character being added must contain a unique combination of **name**, **player**, and **campaign** fields.
 
-{"command":"add-character","info":{"characterInfo":{"name":<character name>,<attribute field>:<attribute value>},"playerInfo":{"player":<player name>},"campaignInfo":{"campaign":<campaign name>}}}
+`{"command":"add-character","info":{"characterInfo":{"name":<character name>,<attribute field>:<attribute value>},"playerInfo":{"player":<player name>},"campaignInfo":{"campaign":<campaign name>}}}`
