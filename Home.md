@@ -12,7 +12,7 @@ To query player details, visit the URL /player/<player name>. The players collec
 To query character details, visit the URL /character/<character name>. The characters collection in the database has unique keys of **name**(character name), **player**, and **campaign**, hence the URL will eventually be updated to specify the **name**, **player**, and **campaign**.
 
 ## Database Insert
-Inserts are done by uploading text files with contains a JSON dictionary. Uploading to a collection is specified by the **command** field of the dictionary.
+Inserts are done by uploading(HTTP PUT) text files with contains a JSON dictionary. Uploading to a collection is specified by the **command** field of the dictionary.
 
 ### Command: add-campaign
 To add a campaign, the **command** field must be set to **add-campaign**. The attributes of the campaign is specified by **campaignInfo** dictionary inside the **info** field. The dictionary of **campaignInfo** must include a unique combination of **campaign**(campaign name), and **dungeonMaster**(player name) fields. 
